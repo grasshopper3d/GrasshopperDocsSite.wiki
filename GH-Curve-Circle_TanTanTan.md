@@ -1,5 +1,5 @@
 ## Tips
-Add your tips below! (click Edit)
+Add your tips by clicking Edit!
 
 ## Examples
 Add your examples below! (click Edit)
