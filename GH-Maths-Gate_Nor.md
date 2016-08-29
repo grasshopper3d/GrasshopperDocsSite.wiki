@@ -1,1 +1,0 @@
-﻿This turns all "falses" to "true" and all "trues" to "falses".
