@@ -1,0 +1,1 @@
+﻿This inverts all booleans.
