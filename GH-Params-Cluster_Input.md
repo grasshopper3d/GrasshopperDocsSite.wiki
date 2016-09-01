@@ -1,0 +1,1 @@
+﻿The cluster input is created automatically when clustering a selection of nodes. The input wires are converted to clusters.
