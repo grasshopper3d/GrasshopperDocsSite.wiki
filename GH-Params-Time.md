@@ -1,0 +1,1 @@
+﻿using a panel with "now" as input renders the current time as output. Connect a timer component set on 1 second to update the time constantly.
