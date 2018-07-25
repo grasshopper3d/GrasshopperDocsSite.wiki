@@ -1,0 +1,1 @@
+﻿Useful tip: **Extend Curve functions as Trim Curve** when using negative Values.
